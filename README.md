@@ -1,98 +1,145 @@
-<div align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Marwanhoo!+😎" />
-</div>
-
 <h1 align="center">Muhammad Anwar Marwan</h1>
 
 <p align="center">
-  <b>Senior Mobile Software Engineer</b><br>
-  Flutter • Android • iOS 👨‍💻
+  <b>Senior Mobile Software Engineer</b> | Flutter • Android • iOS 👨‍💻
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Marwanhoo&label=Profile+Views&style=flat-square&color=0EA5E9" alt="Profile Views">
-</p>
-
----
-
-<h3 align="center">📬 Connect with me</h3>
-
-<p align="center">
-  <a href="https://linkedin.com/in/marwanhoo" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
-  <a href="https://fb.com/marwanhoo" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>&nbsp;
- <!-- <a href="https://github.com/Marwanhoo" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>&nbsp; -->
-  <a href="https://wa.me/+201090039341" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>&nbsp;
-  <a href="https://marwanhoo.bio.link/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>&nbsp;
-  <a href="https://twitter.com/devmarwan" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)"/></a>&nbsp;
-<!-- <a href="https://www.instagram.com/marawanhoo/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>&nbsp; -->
-<!--  <a href="https://marwanhoo.bio.link/" target="_blank"><img src="https://img.shields.io/badge/BIO-00C9B7?style=for-the-badge&logo=linktree&logoColor=white" alt="Bio Link"/></a> -->
-
+  <b>I take businesses from the ground and paper to digital products people use every day.</b>
 </p>
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1cdxIvbC15wdxWo_ya0Gy64YIjEPcaUxU/view" target="_blank"><img src="https://img.shields.io/badge/📄_Download_CV-0EA5E9?style=for-the-badge&logoColor=white" alt="Download CV"/></a>
+  Production mobile apps for companies in Egypt 🇪🇬, Saudi Arabia 🇸🇦 and Kuwait 🇰🇼, owned end to end: requirements, architecture, build, store release and what comes after launch. AI-powered features in production, and an AI-native workflow that ships faster.
 </p>
 
 <p align="center">
-  📧 <b>Personal:</b> Muh.Marwanhoo@gmail.com<br>
-  💼 <b>Business:</b> Muhammad@marwanhoo.com<br>
-  🏢 <b>Work:</b> mohamed.anwar@teleoceans.com
+  <a href="https://linkedin.com/in/marwanhoo"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
+  <a href="https://wa.me/+201090039341"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>&nbsp;
+  <a href="mailto:Muh.Marwanhoo@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <!-- CV button returns here once the new ATS-friendly CV is ready:
+  <a href="CV_LINK"><img src="https://img.shields.io/badge/Download_CV-0EA5E9?style=for-the-badge&logoColor=white" alt="Download CV"/></a>
+  -->
 </p>
+
+<p align="center">
+  <sub>Available for freelance and contract projects &nbsp;·&nbsp; Cairo, Egypt &nbsp;·&nbsp; Remote-friendly</sub><br/>
+  <sub><a href="https://marwanhoo.bio.link/">All links</a> &nbsp;·&nbsp; <a href="https://twitter.com/devmarwan">X</a> &nbsp;·&nbsp; <a href="https://fb.com/marwanhoo">Facebook</a></sub>
+</p>
+
+<br/>
 
 <div align="center">
-    <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
+
+| 10+ | 3 | 8+ | 3 |
+|:---:|:---:|:---:|:---:|
+| apps shipped | markets &nbsp;🇪🇬 🇸🇦 🇰🇼 | industries | app stores |
+
 </div>
 
----
+<br/>
 
-## 🚀 Languages & Tools
+## How I create value
 
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,cpp,java,python" /><br>
-    <img src="https://skillicons.dev/icons?i=kotlin,swift,html,css,c,git,graphql" /><br>
-    <img src="https://skillicons.dev/icons?i=github,androidstudio,vscode,figma,postman" /><br>
-    <img src="https://skillicons.dev/icons?i=gcp,gitlab,gradle,idea,discord,eclipse" /><br>
-    <img src="https://skillicons.dev/icons?i=windows,linux,apple" />
-</div>
+<table>
+  <tr>
+    <td width="64" align="center" valign="middle"><h3>🏗️</h3></td>
+    <td valign="middle"><b>From the ground and paper to digital.</b> Lawyers, real estate offices, contractors, retailers: I turn how a business already works into an app its customers use, from requirements and flows to launch.</td>
+  </tr>
+  <tr>
+    <td width="64" align="center" valign="middle"><h3>🧭</h3></td>
+    <td valign="middle"><b>End-to-end ownership.</b> On several products I ran the whole life cycle: requirements, UI/UX coordination, architecture, development, QA, store release, monitoring and iteration.</td>
+  </tr>
+  <tr>
+    <td width="64" align="center" valign="middle"><h3>🤖</h3></td>
+    <td valign="middle"><b>AI-native engineering.</b> I ship AI features to production, such as virtual try-on and smart matching, and I build with an AI-native workflow, using Claude and modern tooling daily, to move from idea to store faster.</td>
+  </tr>
+</table>
 
-<div align="center">
-    <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
-</div>
+<br/>
 
----
+## Projects
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"> Projects
+<sub>Ordered from the largest impact down. Download figures are approximate combined iOS + Android totals from store consoles and analytics.</sub>
 
-<br>
+<br/>
 
-<!-- ──────────────── LocallyEG ──────────────── -->
+<!-- ═══════════════ 01 · LocallyEG ═══════════════ -->
+<table>
+  <tr>
+    <td width="110" align="center" valign="top">
+      <a href="https://apps.apple.com/us/app/locallyeg/id6743131334"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/40/57/194057e1-1175-afce-a318-e48c0684dddf/Placeholder.mill/512x512bb-75.webp" width="80" height="80" alt="LocallyEG app icon" /></a>
+    </td>
+    <td valign="top">
+      <h3>LocallyEG</h3>
+      <img src="https://img.shields.io/badge/E--commerce_%C2%B7_Fashion-374151?style=flat-square" alt="E-commerce · Fashion" />
+      <img src="https://img.shields.io/badge/Egypt_%C2%B7_GCC-374151?style=flat-square" alt="Egypt · GCC" />
+      <br /><br />
+      <sub><b>Mobile Lead</b> &nbsp;·&nbsp; Teleoceans</sub><br />
+      <sub><b>50K+ downloads</b> &nbsp;·&nbsp; iOS + Android</sub>
+      <p>Locally is Egypt's first boutique for local fashion brands: the latest pieces from more than 100 Egyptian designers, sold through the app, the website and six physical stores, with prices in each shopper's own currency across Egypt and all six GCC countries.</p>
+      <p>I took over a codebase that did not reflect how the business actually ran: disconnected flows, poor performance and an unstable experience. Working from the real operation, from the stores to the back office, I reworked every flow around the business, restructured the app into a clean Flutter architecture and delivered the features that now define the product. The rebuilt app has since passed 50K downloads across iOS and Android.</p>
+      <p><b>Owned the entire mobile side end to end:</b> technical handover, re-architecture, feature roadmap, UI reviews with the designer, backend requirements, store releases, production monitoring and the internal release tooling.</p>
+      <details>
+        <summary><b>Engineering details</b></summary>
+        <br />
+        <b>Scope</b><br />
+        <sub>Handover of a live legacy app → performance and code audit → feature-first rebuild in Flutter with Clean Architecture layers → feature delivery → store releases → production monitoring</sub>
+        <br /><br />
+        <b>What I built</b>
+        <ul>
+          <li><b>AI "Try Before You Buy":</b> a virtual fitting room. The shopper picks a photo from the camera or gallery, the AI renders the product on them, and the results are saved to their profile.</li>
+          <li><b>Shoppable Reels:</b> a vertical video feed streamed through Cloudflare Stream, autoplaying as it comes into view, with the featured products pinned for one-tap purchase.</li>
+          <li><b>Seven markets, one app:</b> Egypt plus all six GCC countries. Country and currency are detected automatically, can be switched by the shopper, and travel with every request so prices and shipping rates are always right.</li>
+          <li><b>Payments:</b> Paymob hosted checkout plus cash on delivery, with the success, pending and failure flows handled in-app.</li>
+          <li><b>Live order tracking:</b> Packing → Picked → In transit → Delivered, with refund and cancellation states, synced with the operations dashboard.</li>
+          <li><b>Controlled releases:</b> soft and forced update flows per platform, driven by version flags managed from <a href="https://locallyeg.web.app/">Locally Dashboard</a>, a Flutter Web tool I built on Firebase Hosting.</li>
+          <li><b>Re-architecture:</b> feature-first structure with Clean Architecture layers, Cubit state management, dependency injection and typed error handling, replacing the tangled legacy code.</li>
+          <li><b>Production health:</b> Sentry crash and ANR reporting in release builds, Firebase Analytics screen tracking, Firebase App Distribution for test builds.</li>
+          <li><b>Also shipped:</b> loyalty points and rewards, promo codes, wishlist, refunds, in-app support chat and issue reporting, store locator with map, size guides, guest browsing, English and Arabic with in-app switching.</li>
+        </ul>
+        <b>Footprint</b><br />
+        <sub>45 feature modules &nbsp;·&nbsp; about 42,000 lines of Dart &nbsp;·&nbsp; live at v3.8 on both stores</sub>
+        <br /><br />
+        <b>System context</b><br />
+        <sub>The app talks to a Laravel API layer on top of Odoo, which runs all six stores and the back office, so stock, orders and pricing live in one system.</sub>
+        <br /><br />
+        <b>Stack</b><br />
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
+        <img src="https://img.shields.io/badge/Clean_Architecture-374151?style=flat-square" alt="Clean Architecture" />
+        <img src="https://img.shields.io/badge/Cubit-374151?style=flat-square" alt="Cubit" />
+        <img src="https://img.shields.io/badge/get__it-374151?style=flat-square" alt="get_it" />
+        <img src="https://img.shields.io/badge/Dio-374151?style=flat-square" alt="Dio" />
+        <img src="https://img.shields.io/badge/go__router-374151?style=flat-square" alt="go_router" />
+        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+        <img src="https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white" alt="Sentry" />
+        <img src="https://img.shields.io/badge/Cloudflare_Stream-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Stream" />
+        <img src="https://img.shields.io/badge/Paymob-374151?style=flat-square" alt="Paymob" />
+        <img src="https://img.shields.io/badge/Laravel_API-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel API" />
+        <img src="https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white" alt="Odoo" />
+        <img src="https://img.shields.io/badge/Flutter_Web_%C2%B7_Firebase_Hosting-374151?style=flat-square" alt="Flutter Web on Firebase Hosting" />
+        <br /><br />
+      </details>
+      <br />
+      <a href="https://apps.apple.com/us/app/locallyeg/id6743131334"><img src="https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" alt="App Store" /></a>&nbsp;
+      <a href="https://play.google.com/store/apps/details?id=com.locallyeg"><img src="https://img.shields.io/badge/Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" /></a>&nbsp;
+      <a href="https://locallyeg.com/"><img src="https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+      <br /><br />
+      <sub><a href="https://locallyeg.com/our-stores">Stores in Egypt</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/locally__eg">Instagram</a> &nbsp;·&nbsp; <a href="https://www.facebook.com/locallyeg">Facebook</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/company/the-locally-experience/">LinkedIn</a></sub>
+    </td>
+  </tr>
+</table>
 
-<details open>
-<summary><h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/63/65/ed/6365ed98-17d9-f212-661a-63c6c7134ab2/Placeholder.mill/400x400bb-75.webp" width="28" style="border-radius: 6px;" /> LocallyEG &nbsp;<img src="https://img.shields.io/badge/🔥_+50K_Downloads-8B5CF6?style=flat-square&logoColor=white" alt="+50K Downloads" /></h3></summary>
+<br/>
 
-> 🛒 Your trusted online shopping destination for Egyptian Local Brands.  
-> Shop the best local clothing brands in Egypt — men's & women's t-shirts, pants, bags, tops, cosmetics, and more! All designed by Egyptian designers 🇪🇬
->
-> **My Role & Engineering Approach:**  
-> As the project manager and lead developer, I took full responsibility for the technical handover of this live application. The initial challenge was a legacy codebase with severe performance issues. I completely refactored the application by applying **Clean Architecture**, separating logic into distinct layers — making the app much faster, easier to maintain, and highly scalable.
->
-> I used **Firebase App Distribution** for efficient test sharing, **Sentry** for real-time error tracking & crash reporting, and **Firebase Analytics** to monitor user engagement and app health in production.
->
-> **Key Features Developed:**
-> - 🤖 **AI "Try Before You Buy"** — Built an interactive virtual fitting room. Users pick their photo, and the AI shows them exactly how a product looks on them.
-> - 🎬 **Shoppable Reels** — Developed a video feed feature similar to reels. The exact product featured in the video is displayed at the bottom for quick access and purchasing.
-> - 💳 **Secure Payments** — Integrated the Paymob payment gateway for seamless and secure transactions.
-> - 📦 **Real-Time Order Tracking** — Dynamic tracking system (Processing → Out for Delivery → Delivered), fully integrated with the admin dashboard.
+<!-- ═══════════════════════════════════════════════════════════════════════
+     LEGACY CARDS BELOW: kept from the previous README so nothing is lost.
+     Each one will be rebuilt in the new card format, project by project,
+     in this order: Mohameek → Namaa → Kuwait Real Estate → Asahl Tasira →
+     Savior → Gymmawy / VIT → Trato → Maqadhina → Matlobak → Hasry.
+     Aqarwy (new) will be added when we reach it.
+     ═══════════════════════════════════════════════════════════════════════ -->
 
-<p>
-  <a href="https://apps.apple.com/us/app/locallyeg/id6743131334" target="_blank"><img src="https://img.shields.io/badge/Apple_App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Apple App Store"/></a>&nbsp;
-  <a href="https://play.google.com/store/apps/details?id=com.locallyeg" target="_blank"><img src="https://img.shields.io/badge/Google_Play_Store-34A853?style=for-the-badge&logo=android&logoColor=white" alt="Google Play Store"/></a>&nbsp;
-  <a href="https://locallyeg.com/" target="_blank"><img src="https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
-</p>
-
-</details>
-
----
 <!-- ──────────────── Mohameek ──────────────── -->
 
 <details open>
@@ -187,6 +234,41 @@
 
 ---
 
+<!-- ──────────────── Asahl Tasira ──────────────── -->
+
+<details open>
+<summary><h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/3f/86/4d3f866f-a343-d14e-5ec8-d5be6a964bd8/Placeholder.mill/400x400bb-75.webp" width="28" style="border-radius: 6px;" /> Asahl Tasira — أسهل تسعيرة &nbsp;<img src="https://img.shields.io/badge/🔥_+50K_Downloads-8B5CF6?style=flat-square&logoColor=white" alt="+50K Downloads" /></h3></summary>
+
+> 🏗️ A Saudi marketplace app that connects people and companies who need construction and home services with vetted, certified suppliers, contractors, and technicians who then submit competitive price quotes 🇸🇦  
+> It connects individuals or companies seeking various services with certified suppliers capable of providing competitive quotes upon request. Think of it as a "reverse marketplace" or RFQ (request-for-quote) platform for the building and home-maintenance sector — instead of you calling around, the suppliers come to you with bids.
+>
+> **How it works:**  
+> The core flow is: the user sends a request with the details of the service needed, receives several quotes from certified suppliers inside the app, reviews them and picks the most suitable in terms of price and quality, then pays electronically through the app's secure system while tracking the order and communicating with the supplier until the service is complete. Quotes typically arrive in under 5 minutes after the request is sent, and you compare on price, ratings, and execution time before choosing.
+>
+> **Services covered:**  
+> The app aims to be an all-in-one hub. It covers construction and building, electrical work, plumbing, carpentry, glass and aluminum, kitchens and cabinets, and interior finishing, plus more specific categories like interlock/curbstones, ceramic and porcelain, ready-mix concrete, AC, cleaning, and painting.
+>
+> **Key Features:**
+> - 🔍 **Vetted supplier network** — suppliers go through screening that includes verifying commercial registration, reviewing experience and past projects, checking ratings and reputation, and ongoing performance monitoring.
+> - ⚡ **Multiple quotes fast** — with full pricing transparency (detailed quotes, no hidden fees).
+> - 💳 **Flexible, secure payments** — electronic or cash payment, wallet payment with recharge, and installment options.
+> - 📦 **Real-time order tracking** — in-app chat with suppliers, file/photo uploads, and a rating/review system after completion.
+> - 📞 **Customer support** — via phone, WhatsApp, and in-app.
+>
+> **Business model:**  
+> Registration and use are completely free for project owners — you only pay the supplier you choose after agreeing on a price. It's a two-sided marketplace: project owners on one side, suppliers/contractors/technicians on the other.
+
+
+<p>
+  <a href="https://apps.apple.com/us/app/%D8%A7%D8%B3%D9%87%D9%84-%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9/id6748383709" target="_blank"><img src="https://img.shields.io/badge/Apple_App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Apple App Store"/></a>&nbsp;
+  <a href="https://play.google.com/store/apps/details?id=com.mhsneen.tasera" target="_blank"><img src="https://img.shields.io/badge/Google_Play_Store-34A853?style=for-the-badge&logo=android&logoColor=white" alt="Google Play Store"/></a>&nbsp;
+  <a href="https://site.asahltasira.sa/" target="_blank"><img src="https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+</p>
+
+</details>
+
+---
+
 <!-- ──────────────── Savior ──────────────── -->
 
 <details open>
@@ -205,6 +287,22 @@
 <p>
   <a href="https://apps.apple.com/us/app/%D8%A7%D9%84%D9%85%D9%86%D9%82%D8%B0-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84/id6749821522" target="_blank"><img src="https://img.shields.io/badge/Apple_App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Apple App Store"/></a>&nbsp;
   <a href="https://play.google.com/store/apps/details?id=com.art4muslim.savior" target="_blank"><img src="https://img.shields.io/badge/Google_Play_Store-34A853?style=for-the-badge&logo=android&logoColor=white" alt="Google Play Store"/></a>
+</p>
+
+</details>
+
+---
+
+<!-- ──────────────── VIT Club / Gymmawy ──────────────── -->
+
+<details open>
+<summary><h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/9c/85/2d/9c852d3c-61cf-00bc-c0c9-7fddeb969ace/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/400x400ia-75.webp" width="28" style="border-radius: 6px;" /> VIT Club — GYMMAWY</h3></summary>
+
+> A women's sports club meeting all your fitness needs under one roof — multiple devices, diverse classes, and an integrated staff of female trainers and administrators.
+
+<p>
+  <a href="https://apps.apple.com/sa/app/vit-fitness/id1645092433" target="_blank"><img src="https://img.shields.io/badge/Apple_App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Apple App Store"/></a>&nbsp;
+  <a href="https://play.google.com/store/apps/details?id=com.gymmawy.vit" target="_blank"><img src="https://img.shields.io/badge/Google_Play_Store-34A853?style=for-the-badge&logo=android&logoColor=white" alt="Google Play Store"/></a>
 </p>
 
 </details>
@@ -254,41 +352,6 @@
 
 ---
 
-<!-- ──────────────── Asahl Tasira ──────────────── -->
-
-<details open>
-<summary><h3><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/3f/86/4d3f866f-a343-d14e-5ec8-d5be6a964bd8/Placeholder.mill/400x400bb-75.webp" width="28" style="border-radius: 6px;" /> Asahl Tasira — أسهل تسعيرة &nbsp;<img src="https://img.shields.io/badge/🔥_+50K_Downloads-8B5CF6?style=flat-square&logoColor=white" alt="+50K Downloads" /></h3></summary>
-
-> 🏗️ A Saudi marketplace app that connects people and companies who need construction and home services with vetted, certified suppliers, contractors, and technicians who then submit competitive price quotes 🇸🇦  
-> It connects individuals or companies seeking various services with certified suppliers capable of providing competitive quotes upon request. Think of it as a "reverse marketplace" or RFQ (request-for-quote) platform for the building and home-maintenance sector — instead of you calling around, the suppliers come to you with bids.
->
-> **How it works:**  
-> The core flow is: the user sends a request with the details of the service needed, receives several quotes from certified suppliers inside the app, reviews them and picks the most suitable in terms of price and quality, then pays electronically through the app's secure system while tracking the order and communicating with the supplier until the service is complete. Quotes typically arrive in under 5 minutes after the request is sent, and you compare on price, ratings, and execution time before choosing.
->
-> **Services covered:**  
-> The app aims to be an all-in-one hub. It covers construction and building, electrical work, plumbing, carpentry, glass and aluminum, kitchens and cabinets, and interior finishing, plus more specific categories like interlock/curbstones, ceramic and porcelain, ready-mix concrete, AC, cleaning, and painting.
->
-> **Key Features:**
-> - 🔍 **Vetted supplier network** — suppliers go through screening that includes verifying commercial registration, reviewing experience and past projects, checking ratings and reputation, and ongoing performance monitoring.
-> - ⚡ **Multiple quotes fast** — with full pricing transparency (detailed quotes, no hidden fees).
-> - 💳 **Flexible, secure payments** — electronic or cash payment, wallet payment with recharge, and installment options.
-> - 📦 **Real-time order tracking** — in-app chat with suppliers, file/photo uploads, and a rating/review system after completion.
-> - 📞 **Customer support** — via phone, WhatsApp, and in-app.
->
-> **Business model:**  
-> Registration and use are completely free for project owners — you only pay the supplier you choose after agreeing on a price. It's a two-sided marketplace: project owners on one side, suppliers/contractors/technicians on the other.
-
-
-<p>
-  <a href="https://apps.apple.com/us/app/%D8%A7%D8%B3%D9%87%D9%84-%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9/id6748383709" target="_blank"><img src="https://img.shields.io/badge/Apple_App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Apple App Store"/></a>&nbsp;
-  <a href="https://play.google.com/store/apps/details?id=com.mhsneen.tasera" target="_blank"><img src="https://img.shields.io/badge/Google_Play_Store-34A853?style=for-the-badge&logo=android&logoColor=white" alt="Google Play Store"/></a>&nbsp;
-  <a href="https://site.asahltasira.sa/" target="_blank"><img src="https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
-</p>
-
-</details>
-
----
-
 <!-- ──────────────── Matlobak ──────────────── -->
 
 <details open>
@@ -321,28 +384,88 @@
 
 </details>
 
----
+<!-- ═══════════════ END OF LEGACY CARDS ═══════════════ -->
 
-<!-- ──────────────── VIT Club ──────────────── -->
+<br/>
 
-<details open>
-<summary><h3><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/9c/85/2d/9c852d3c-61cf-00bc-c0c9-7fddeb969ace/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/400x400ia-75.webp" width="28" style="border-radius: 6px;" /> VIT Club — GYMMAWY</h3></summary>
-
-> A women's sports club meeting all your fitness needs under one roof — multiple devices, diverse classes, and an integrated staff of female trainers and administrators.
+## Stack & toolkit
 
 <p>
-  <a href="https://apps.apple.com/sa/app/vit-fitness/id1645092433" target="_blank"><img src="https://img.shields.io/badge/Apple_App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Apple App Store"/></a>&nbsp;
-  <a href="https://play.google.com/store/apps/details?id=com.gymmawy.vit" target="_blank"><img src="https://img.shields.io/badge/Google_Play_Store-34A853?style=for-the-badge&logo=android&logoColor=white" alt="Google Play Store"/></a>
+  <b>Mobile</b><br/>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white" alt="iOS" />
 </p>
 
-</details>
+<p>
+  <b>Architecture & state</b><br/>
+  <img src="https://img.shields.io/badge/Clean_Architecture-374151?style=flat-square" alt="Clean Architecture" />
+  <img src="https://img.shields.io/badge/SOLID-374151?style=flat-square" alt="SOLID" />
+  <img src="https://img.shields.io/badge/MVVM-374151?style=flat-square" alt="MVVM" />
+  <img src="https://img.shields.io/badge/Bloc_%C2%B7_Cubit-374151?style=flat-square" alt="Bloc · Cubit" />
+</p>
 
----
+<p>
+  <b>Backend, data & integrations</b><br/>
+  <img src="https://img.shields.io/badge/REST_APIs-374151?style=flat-square" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Paymob-374151?style=flat-square" alt="Paymob payments" />
+  <img src="https://img.shields.io/badge/Fawry-374151?style=flat-square" alt="Fawry payments" />
+  <img src="https://img.shields.io/badge/Fawaterak-374151?style=flat-square" alt="Fawaterak payments" />
+  <img src="https://img.shields.io/badge/Google_Maps-374151?style=flat-square" alt="Google Maps" />
+  <img src="https://img.shields.io/badge/Push_Notifications-374151?style=flat-square" alt="Push Notifications" />
+  <img src="https://img.shields.io/badge/In--App_Purchases-374151?style=flat-square" alt="In-App Purchases" />
+  <img src="https://img.shields.io/badge/Deep_Linking-374151?style=flat-square" alt="Deep Linking" />
+  <img src="https://img.shields.io/badge/Real--time_video_%26_chat-374151?style=flat-square" alt="Real-time video and chat" />
+</p>
 
-<div align="center">
-    <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
-</div>
+<p>
+  <b>Quality & delivery</b><br/>
+  <img src="https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white" alt="Sentry" />
+  <img src="https://img.shields.io/badge/Firebase_Analytics-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase Analytics" />
+  <img src="https://img.shields.io/badge/Firebase_App_Distribution-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase App Distribution" />
+  <img src="https://img.shields.io/badge/Git_%26_GitHub-F05032?style=flat-square&logo=git&logoColor=white" alt="Git and GitHub" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/App_Store_publishing-374151?style=flat-square" alt="App Store publishing" />
+  <img src="https://img.shields.io/badge/Google_Play_publishing-374151?style=flat-square" alt="Google Play publishing" />
+  <img src="https://img.shields.io/badge/AppGallery_publishing-374151?style=flat-square" alt="AppGallery publishing" />
+</p>
 
-<p align="center">
-  <b>Made with ❤️ by Marwanhoo</b>
+<p>
+  <b>AI-native workflow</b><br/>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Claude_Code-1F2937?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/AI--assisted_development-374151?style=flat-square" alt="AI-assisted development" />
+  <img src="https://img.shields.io/badge/AI_features_in_production-374151?style=flat-square" alt="AI features in production" />
+</p>
+
+<p>
+  <b>Real-device test lab:</b> every release is verified on current flagship hardware, the latest iPhone, Samsung Galaxy and Google Pixel, from a MacBook Pro (2024).
+</p>
+
+<br/>
+
+## Teaching
+
+<p>
+  <b>Mobile App Instructor, Flutter</b> &nbsp;·&nbsp; Ministry of Communications and Information Technology (MCIT), <a href="https://debi.gov.eg/">DEBI</a> program &nbsp;·&nbsp; Sep – Nov 2025<br/>
+  Trained a cohort of students to start their careers as professional Flutter developers.
+</p>
+
+<br/>
+
+## Contact
+
+<p>
+  📱 <b>WhatsApp:</b> <a href="https://wa.me/+201090039341">+20 109 003 9341</a><br/>
+  📧 <b>Email:</b> <a href="mailto:Muh.Marwanhoo@gmail.com">Muh.Marwanhoo@gmail.com</a><br/>
+  💼 <b>LinkedIn:</b> <a href="https://linkedin.com/in/marwanhoo">linkedin.com/in/marwanhoo</a><br/>
+  🔗 <b>All links:</b> <a href="https://marwanhoo.bio.link/">marwanhoo.bio.link</a>
 </p>
