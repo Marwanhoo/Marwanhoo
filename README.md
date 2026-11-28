@@ -373,13 +373,19 @@
   <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,apple,firebase,supabase,graphql,git,figma,postman,sentry&perline=6" alt="Flutter, Dart, Kotlin, Android Studio, Apple, Firebase, Supabase, GraphQL, Git, Figma, Postman, Sentry" />
 </p>
 
-**Mobile:** Flutter · Dart · Kotlin · Android · iOS
+**Mobile:** Flutter · Dart · Kotlin · Android · iOS · Material Design · Human Interface Guidelines
 
-**Architecture:** Clean Architecture · SOLID · MVVM · Bloc and Cubit
+**Architecture:** OOP · SOLID Principles · Clean Architecture · MVVM · Bloc · Cubit
 
-**Services:** REST and GraphQL APIs · Firebase · Supabase · payments (Paymob, Fawry) · maps · push notifications
+**Data and APIs:** RESTful APIs · GraphQL · Firebase · Supabase · SQLite · Shared Preferences
 
-**Release:** App Store · Google Play · AppGallery · Sentry
+**Integrations:** Google Maps · Payment Gateways (Paymob, Fawry) · Push Notifications · Authentication & Authorization · In-App Purchases · Deep Linking · Live Streaming & Real-time Communication
+
+**Tools:** Git & GitHub · Jira · Postman · Figma · Android Studio · Xcode · Sentry
+
+**Publishing:** App Store · Google Play · AppGallery
+
+**Soft skills:** Teamwork · Problem Solving · Communication · Time Management · Leadership · Mentoring & Teaching
 
 ## Teaching
 
