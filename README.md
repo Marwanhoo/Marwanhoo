@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/marwanhoo"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="40" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;
   <a href="https://wa.me/+201090039341"><img src="https://img.icons8.com/fluency/96/whatsapp.png" width="40" height="40" alt="WhatsApp" /></a>&nbsp;&nbsp;
-  <a href="mailto:Muh.Marwanhoo@gmail.com"><img src="https://img.icons8.com/fluency/96/gmail-new.png" width="40" height="40" alt="Email" /></a>&nbsp;&nbsp;
+  <a href="mailto:marwanhoo.swe@gmail.com"><img src="https://img.icons8.com/fluency/96/gmail-new.png" width="40" height="40" alt="Email" /></a>&nbsp;&nbsp;
   <a href="https://marwanhoo.bio.link/"><img src="https://img.icons8.com/fluency/96/link.png" width="40" height="40" alt="All links" /></a>
 </p>
 
@@ -291,19 +291,49 @@
 
 <table align="center">
   <tr>
-    <td align="center" valign="top"><a href="https://apps.apple.com/us/app/60-minute-center/id6737166945"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/9e/4f/5f9e4f4a-a919-09a2-ae53-ff0342557294/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="56" height="56" alt="60 Minute Center" /></a><br /><sub>60 Minute Center</sub><br /><a href="https://play.google.com/store/apps/details?id=com.gymmawy.sixtyminutes"><img src="https://img.icons8.com/fluency/96/google-play.png" width="28" height="28" alt="60 Minute Center on Google Play" /></a>&nbsp;<a href="https://apps.apple.com/us/app/60-minute-center/id6737166945"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="28" height="28" alt="60 Minute Center on the App Store" /></a></td>
-    <td align="center" valign="top"><a href="https://apps.apple.com/us/app/redbone-gym/id6748324835"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/e5/a6/5ee5a6e0-a395-1779-543b-b0bbd9137e7c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/400x400Icon.ApSiOS01-75.webp" width="56" height="56" alt="RedBone Gym" /></a><br /><sub>RedBone Gym</sub><br /><a href="https://play.google.com/store/apps/details?id=com.gymmawy.redbone"><img src="https://img.icons8.com/fluency/96/google-play.png" width="28" height="28" alt="RedBone Gym on Google Play" /></a>&nbsp;<a href="https://apps.apple.com/us/app/redbone-gym/id6748324835"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="28" height="28" alt="RedBone Gym on the App Store" /></a></td>
-    <td align="center" valign="top"><a href="https://apps.apple.com/us/app/the-cakorinas/id6482982520"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/de/e4/dddee432-2544-3b13-d907-4552de73a6db/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="56" height="56" alt="The Cakorinas" /></a><br /><sub>The Cakorinas</sub><br /><a href="https://play.google.com/store/apps/details?id=com.gymmawy.cakorinas"><img src="https://img.icons8.com/fluency/96/google-play.png" width="28" height="28" alt="The Cakorinas on Google Play" /></a>&nbsp;<a href="https://apps.apple.com/us/app/the-cakorinas/id6482982520"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="28" height="28" alt="The Cakorinas on the App Store" /></a></td>
+    <td align="center" width="62"><a href="https://apps.apple.com/us/app/60-minute-center/id6737166945"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/9e/4f/5f9e4f4a-a919-09a2-ae53-ff0342557294/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="36" height="36" alt="60 Minute Center" /></a></td>
+    <td>60 Minute Center</td>
+    <td align="right" width="88" nowrap="nowrap"><a href="https://play.google.com/store/apps/details?id=com.gymmawy.sixtyminutes"><img src="https://img.icons8.com/fluency/96/google-play.png" width="28" height="28" alt="60 Minute Center on Google Play" /></a>&nbsp;<a href="https://apps.apple.com/us/app/60-minute-center/id6737166945"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="28" height="28" alt="60 Minute Center on the App Store" /></a></td>
   </tr>
   <tr>
-    <td align="center" valign="top"><a href="https://apps.apple.com/us/app/fitness-step/id6483912378"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/42/10/3d421093-56ee-f4bb-b76b-4f9fdc842957/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="56" height="56" alt="Fitness Step" /></a><br /><sub>Fitness Step</sub><br /><a href="https://play.google.com/store/apps/details?id=com.gymmawy.step.fitness"><img src="https://img.icons8.com/fluency/96/google-play.png" width="28" height="28" alt="Fitness Step on Google Play" /></a>&nbsp;<a href="https://apps.apple.com/us/app/fitness-step/id6483912378"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="28" height="28" alt="Fitness Step on the App Store" /></a></td>
-    <td align="center" valign="top"><a href="https://apps.apple.com/us/app/almada-gym/id6670324213"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/02/f7/c402f701-eef6-87f7-867f-2d2299ea8c9c/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/400x400Icon.ApSiOS01-75.webp" width="56" height="56" alt="Almada Gym" /></a><br /><sub>Almada Gym</sub><br /><a href="https://play.google.com/store/apps/details?id=com.gymmawy.almada"><img src="https://img.icons8.com/fluency/96/google-play.png" width="28" height="28" alt="Almada Gym on Google Play" /></a>&nbsp;<a href="https://apps.apple.com/us/app/almada-gym/id6670324213"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="28" height="28" alt="Almada Gym on the App Store" /></a></td>
-    <td align="center" valign="top"><a href="https://apps.apple.com/us/app/premier-fitness-center/id6760142906"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/32/e1/f932e1f4-ce00-29c6-059f-e777dc7be16f/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="56" height="56" alt="Premier Fitness Center" /></a><br /><sub>Premier Fitness Center</sub><br /><a href="https://play.google.com/store/apps/details?id=com.gymmawy.premier"><img src="https://img.icons8.com/fluency/96/google-play.png" width="28" height="28" alt="Premier Fitness Center on Google Play" /></a>&nbsp;<a href="https://apps.apple.com/us/app/premier-fitness-center/id6760142906"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="28" height="28" alt="Premier Fitness Center on the App Store" /></a></td>
+    <td align="center" width="62"><a href="https://apps.apple.com/us/app/redbone-gym/id6748324835"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/e5/a6/5ee5a6e0-a395-1779-543b-b0bbd9137e7c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/400x400Icon.ApSiOS01-75.webp" width="36" height="36" alt="RedBone Gym" /></a></td>
+    <td>RedBone Gym</td>
+    <td align="right" width="88" nowrap="nowrap"><a href="https://play.google.com/store/apps/details?id=com.gymmawy.redbone"><img src="https://img.icons8.com/fluency/96/google-play.png" width="28" height="28" alt="RedBone Gym on Google Play" /></a>&nbsp;<a href="https://apps.apple.com/us/app/redbone-gym/id6748324835"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="28" height="28" alt="RedBone Gym on the App Store" /></a></td>
   </tr>
   <tr>
-    <td align="center" valign="top"><a href="https://apps.apple.com/us/app/the-russian-whale/id6828628593"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/5c/58/2b5c5820-bdb8-0c8f-4c18-310dea9113ee/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="56" height="56" alt="The Russian Whale" /></a><br /><sub>The Russian Whale</sub><br /><a href="https://play.google.com/store/apps/details?id=com.gymmawy.russianwhale"><img src="https://img.icons8.com/fluency/96/google-play.png" width="28" height="28" alt="The Russian Whale on Google Play" /></a>&nbsp;<a href="https://apps.apple.com/us/app/the-russian-whale/id6828628593"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="28" height="28" alt="The Russian Whale on the App Store" /></a></td>
-    <td align="center" valign="top"><a href="https://apps.apple.com/us/app/i-forma-gym/id6836907018"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fa/b6/a7/fab6a7b0-8d35-ead0-fb14-afab8071ea59/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="56" height="56" alt="I Forma Gym" /></a><br /><sub>I Forma Gym</sub><br /><a href="https://play.google.com/store/apps/details?id=com.gymmawy.iforma"><img src="https://img.icons8.com/fluency/96/google-play.png" width="28" height="28" alt="I Forma Gym on Google Play" /></a>&nbsp;<a href="https://apps.apple.com/us/app/i-forma-gym/id6836907018"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="28" height="28" alt="I Forma Gym on the App Store" /></a></td>
-    <td align="center" valign="top"><a href="https://apps.apple.com/sa/app/vit-fitness/id1645092433"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/9c/85/2d/9c852d3c-61cf-00bc-c0c9-7fddeb969ace/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/400x400ia-75.webp" width="56" height="56" alt="VIT Fitness" /></a><br /><sub>VIT Fitness</sub><br /><a href="https://apps.apple.com/sa/app/vit-fitness/id1645092433"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="28" height="28" alt="VIT Fitness on the App Store" /></a></td>
+    <td align="center" width="62"><a href="https://apps.apple.com/us/app/the-cakorinas/id6482982520"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/de/e4/dddee432-2544-3b13-d907-4552de73a6db/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="36" height="36" alt="The Cakorinas" /></a></td>
+    <td>The Cakorinas</td>
+    <td align="right" width="88" nowrap="nowrap"><a href="https://play.google.com/store/apps/details?id=com.gymmawy.cakorinas"><img src="https://img.icons8.com/fluency/96/google-play.png" width="28" height="28" alt="The Cakorinas on Google Play" /></a>&nbsp;<a href="https://apps.apple.com/us/app/the-cakorinas/id6482982520"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="28" height="28" alt="The Cakorinas on the App Store" /></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="62"><a href="https://apps.apple.com/us/app/fitness-step/id6483912378"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/42/10/3d421093-56ee-f4bb-b76b-4f9fdc842957/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="36" height="36" alt="Fitness Step" /></a></td>
+    <td>Fitness Step</td>
+    <td align="right" width="88" nowrap="nowrap"><a href="https://play.google.com/store/apps/details?id=com.gymmawy.step.fitness"><img src="https://img.icons8.com/fluency/96/google-play.png" width="28" height="28" alt="Fitness Step on Google Play" /></a>&nbsp;<a href="https://apps.apple.com/us/app/fitness-step/id6483912378"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="28" height="28" alt="Fitness Step on the App Store" /></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="62"><a href="https://apps.apple.com/us/app/almada-gym/id6670324213"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/02/f7/c402f701-eef6-87f7-867f-2d2299ea8c9c/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/400x400Icon.ApSiOS01-75.webp" width="36" height="36" alt="Almada Gym" /></a></td>
+    <td>Almada Gym</td>
+    <td align="right" width="88" nowrap="nowrap"><a href="https://play.google.com/store/apps/details?id=com.gymmawy.almada"><img src="https://img.icons8.com/fluency/96/google-play.png" width="28" height="28" alt="Almada Gym on Google Play" /></a>&nbsp;<a href="https://apps.apple.com/us/app/almada-gym/id6670324213"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="28" height="28" alt="Almada Gym on the App Store" /></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="62"><a href="https://apps.apple.com/us/app/premier-fitness-center/id6760142906"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/32/e1/f932e1f4-ce00-29c6-059f-e777dc7be16f/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="36" height="36" alt="Premier Fitness Center" /></a></td>
+    <td>Premier Fitness Center</td>
+    <td align="right" width="88" nowrap="nowrap"><a href="https://play.google.com/store/apps/details?id=com.gymmawy.premier"><img src="https://img.icons8.com/fluency/96/google-play.png" width="28" height="28" alt="Premier Fitness Center on Google Play" /></a>&nbsp;<a href="https://apps.apple.com/us/app/premier-fitness-center/id6760142906"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="28" height="28" alt="Premier Fitness Center on the App Store" /></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="62"><a href="https://apps.apple.com/us/app/the-russian-whale/id6828628593"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/5c/58/2b5c5820-bdb8-0c8f-4c18-310dea9113ee/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="36" height="36" alt="The Russian Whale" /></a></td>
+    <td>The Russian Whale</td>
+    <td align="right" width="88" nowrap="nowrap"><a href="https://play.google.com/store/apps/details?id=com.gymmawy.russianwhale"><img src="https://img.icons8.com/fluency/96/google-play.png" width="28" height="28" alt="The Russian Whale on Google Play" /></a>&nbsp;<a href="https://apps.apple.com/us/app/the-russian-whale/id6828628593"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="28" height="28" alt="The Russian Whale on the App Store" /></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="62"><a href="https://apps.apple.com/us/app/i-forma-gym/id6836907018"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fa/b6/a7/fab6a7b0-8d35-ead0-fb14-afab8071ea59/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="36" height="36" alt="I Forma Gym" /></a></td>
+    <td>I Forma Gym</td>
+    <td align="right" width="88" nowrap="nowrap"><a href="https://play.google.com/store/apps/details?id=com.gymmawy.iforma"><img src="https://img.icons8.com/fluency/96/google-play.png" width="28" height="28" alt="I Forma Gym on Google Play" /></a>&nbsp;<a href="https://apps.apple.com/us/app/i-forma-gym/id6836907018"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="28" height="28" alt="I Forma Gym on the App Store" /></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="62"><a href="https://apps.apple.com/sa/app/vit-fitness/id1645092433"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/9c/85/2d/9c852d3c-61cf-00bc-c0c9-7fddeb969ace/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/400x400ia-75.webp" width="36" height="36" alt="VIT Fitness" /></a></td>
+    <td>VIT Fitness</td>
+    <td align="right" width="88" nowrap="nowrap"><a href="https://apps.apple.com/sa/app/vit-fitness/id1645092433"><img src="https://img.icons8.com/fluency/96/apple-app-store.png" width="28" height="28" alt="VIT Fitness on the App Store" /></a></td>
   </tr>
 </table>
 
@@ -650,10 +680,12 @@
 <p align="center">
   <a href="https://linkedin.com/in/marwanhoo"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="40" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;
   <a href="https://wa.me/+201090039341"><img src="https://img.icons8.com/fluency/96/whatsapp.png" width="40" height="40" alt="WhatsApp" /></a>&nbsp;&nbsp;
-  <a href="mailto:Muh.Marwanhoo@gmail.com"><img src="https://img.icons8.com/fluency/96/gmail-new.png" width="40" height="40" alt="Email" /></a>&nbsp;&nbsp;
+  <a href="mailto:marwanhoo.swe@gmail.com"><img src="https://img.icons8.com/fluency/96/gmail-new.png" width="40" height="40" alt="Email" /></a>&nbsp;&nbsp;
   <a href="https://marwanhoo.bio.link/"><img src="https://img.icons8.com/fluency/96/link.png" width="40" height="40" alt="All links" /></a>
 </p>
 
 <p align="center">
-  <sub>WhatsApp +20 109 003 9341 &nbsp;·&nbsp; Muh.Marwanhoo@gmail.com</sub>
+  <sub>WhatsApp: <a href="https://wa.me/+201090039341">+20 109 003 9341</a></sub><br />
+  <sub>Personal email: <a href="mailto:marwanhoo.swe@gmail.com">marwanhoo.swe@gmail.com</a></sub><br />
+  <sub>Work email: <a href="mailto:mohamed.anwar@teleoceans.com">mohamed.anwar@teleoceans.com</a></sub>
 </p>
