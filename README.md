@@ -101,7 +101,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.mohameek.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+  <a href="https://mohameek-eg.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -216,6 +216,196 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
+<!-- ──────────────── Save Plus ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/sa/app/save-plus-%D9%85%D8%B2%D8%A7%D9%8A%D8%A7-%D8%B3%D9%8A%D9%81-%D8%A8%D9%84%D8%B3/id1329933794"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/d1/fc/5cd1fc03-5dfc-bcdd-3267-eaf88f3f8330/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="96" height="96" alt="Save Plus app icon" /></a>
+</p>
+
+<h3 align="center">Save Plus</h3>
+
+<p align="center">
+  Benefits and discounts app for students, employees and families in Saudi Arabia<br />
+  <sub>Teleoceans</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Benefits-374151?style=flat-square" alt="Benefits" />
+  <img src="https://img.shields.io/badge/Saudi_Arabia-374151?style=flat-square" alt="Saudi Arabia" />
+</p>
+
+- 🗺️ **Nearby offers:** find discounts around you on the map.
+- 📷 **Scan to save:** scan the merchant's QR code and get the discount on the spot.
+- 🎁 **Points and rewards:** collect points and exchange them for rewards and vouchers.
+- 👨‍👩‍👧 **Family members:** add your family so they share the membership benefits.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.teleoceans.saveplus"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/sa/app/save-plus-%D9%85%D8%B2%D8%A7%D9%8A%D8%A7-%D8%B3%D9%8A%D9%81-%D8%A8%D9%84%D8%B3/id1329933794"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+</p>
+
+<p align="center">
+  <sub>Also on Google Play as <a href="https://play.google.com/store/apps/details?id=com.exclusave">ExcluSave</a>, the earlier Android app.</sub>
+</p>
+
+<p align="center">
+  <a href="https://exclusaveapp.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+<!-- ──────────────── Gymmawy ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/gymmawy-gym-club-members/id6835888525"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4b/55/d0/4b55d03c-e972-a7f3-d662-9b5cd30b3844/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="96" height="96" alt="Gymmawy app icon" /></a>
+</p>
+
+<h3 align="center">Gymmawy</h3>
+
+<p align="center">
+  Gym management platform (SaaS) with a branded member app for every gym
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SaaS-374151?style=flat-square" alt="SaaS" />
+  <img src="https://img.shields.io/badge/Fitness-374151?style=flat-square" alt="Fitness" />
+</p>
+
+- 🏋️ **For gym owners:** memberships, attendance, bookings, point of sale, trainers and reports in one cloud system, with a [live demo](https://demo.gymmawy.com/).
+- 📱 **For members:** a barcode membership card, plans and renewals, classes and personal training sessions.
+- 🏷️ **Branded apps:** each gym gets its own app on the App Store and Google Play.
+- 🔎 **Gym guide:** the [Gymmawy guide app](https://play.google.com/store/apps/details?id=com.gymmawy) lists more than 747 gyms across Egypt.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.gymmawy.app"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/gymmawy-gym-club-members/id6835888525"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+</p>
+
+<p align="center">
+  <a href="https://gymmawy.com/ar"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+</p>
+
+<p align="center">
+  <b>Gym apps built on Gymmawy</b>
+</p>
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/60-minute-center/id6737166945"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/9e/4f/5f9e4f4a-a919-09a2-ae53-ff0342557294/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="48" height="48" alt="60 Minute Center" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/redbone-gym/id6748324835"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/e5/a6/5ee5a6e0-a395-1779-543b-b0bbd9137e7c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/400x400Icon.ApSiOS01-75.webp" width="48" height="48" alt="RedBone Gym" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/the-cakorinas/id6482982520"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/de/e4/dddee432-2544-3b13-d907-4552de73a6db/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="48" height="48" alt="The Cakorinas" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/fitness-step/id6483912378"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/42/10/3d421093-56ee-f4bb-b76b-4f9fdc842957/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="48" height="48" alt="Fitness Step" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/almada-gym/id6670324213"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/02/f7/c402f701-eef6-87f7-867f-2d2299ea8c9c/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/400x400Icon.ApSiOS01-75.webp" width="48" height="48" alt="Almada Gym" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/premier-fitness-center/id6760142906"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/32/e1/f932e1f4-ce00-29c6-059f-e777dc7be16f/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="48" height="48" alt="Premier Fitness Center" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/the-russian-whale/id6828628593"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/5c/58/2b5c5820-bdb8-0c8f-4c18-310dea9113ee/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="48" height="48" alt="The Russian Whale" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/i-forma-gym/id6836907018"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fa/b6/a7/fab6a7b0-8d35-ead0-fb14-afab8071ea59/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="48" height="48" alt="I Forma Gym" /></a>&nbsp;
+  <a href="https://apps.apple.com/sa/app/vit-fitness/id1645092433"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/9c/85/2d/9c852d3c-61cf-00bc-c0c9-7fddeb969ace/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/400x400ia-75.webp" width="48" height="48" alt="VIT Fitness" /></a>
+</p>
+
+<p align="center">
+  <sub><a href="https://play.google.com/store/apps/details?id=com.gymmawy.sixtyminutes">60 Minute Center</a>&nbsp;· <a href="https://play.google.com/store/apps/details?id=com.gymmawy.redbone">RedBone Gym</a>&nbsp;· <a href="https://play.google.com/store/apps/details?id=com.gymmawy.cakorinas">The Cakorinas</a>&nbsp;· <a href="https://play.google.com/store/apps/details?id=com.gymmawy.step.fitness">Fitness Step</a>&nbsp;· <a href="https://play.google.com/store/apps/details?id=com.gymmawy.almada">Almada Gym</a>&nbsp;· <a href="https://play.google.com/store/apps/details?id=com.gymmawy.premier">Premier Fitness Center</a>&nbsp;· <a href="https://play.google.com/store/apps/details?id=com.gymmawy.russianwhale">The Russian Whale</a>&nbsp;· <a href="https://play.google.com/store/apps/details?id=com.gymmawy.iforma">I Forma Gym</a>&nbsp;· VIT Fitness</sub><br />
+  <sub>Icons open the App Store, names open Google Play.</sub>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+<!-- ──────────────── Gamdeen ──────────────── -->
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.gamdeen"><img src="https://play-lh.googleusercontent.com/29w1aNnKkCN7OzZS7ELsFRoyUcmsyy_w07IjAma4Cdt_dcolXpbCaBoT0tZvSlDPjw8ZYyQML4ZBG1rbEWIsag=s192-br45" width="96" height="96" alt="Gamdeen app icon" /></a>
+</p>
+
+<h3 align="center">Gamdeen</h3>
+
+<p align="center">
+  Calorie tracker that reads your meal from a photo<br />
+  <sub>Gymmawy</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Health-374151?style=flat-square" alt="Health" />
+  <img src="https://img.shields.io/badge/AI-374151?style=flat-square" alt="AI" />
+</p>
+
+- 📸 **Calories by photo:** snap your plate and AI finds the dishes, portions and calories, including Egyptian and Gulf food.
+- 🎙️ **Voice and barcode:** say what you ate or scan a product to log it.
+- 🏃 **Walks and runs:** track your route with GPS and connect your watch.
+- 👥 **Group challenges:** join friends and beat a boss with your steps.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.gamdeen"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>
+</p>
+
+<p align="center">
+  <a href="https://gamdeen.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+<!-- ──────────────── Steren Cars ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/steren-cars-%D8%B3%D8%AA%D9%8A%D8%B1%D9%86-%D9%83%D8%A7%D8%B1%D8%B2/id6773793131"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/bd/a4/7dbda4cf-5537-50d1-f1fb-874ca8d5fdd6/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="96" height="96" alt="Steren Cars app icon" /></a>
+</p>
+
+<h3 align="center">Steren Cars</h3>
+
+<p align="center">
+  Iraq's car marketplace for new and used cars from verified dealers
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Marketplace-374151?style=flat-square" alt="Marketplace" />
+  <img src="https://img.shields.io/badge/Iraq-374151?style=flat-square" alt="Iraq" />
+</p>
+
+- 🔎 **Smart search:** filter by brand, price, year, mileage and body type.
+- 💵 **Real prices:** every listing shows its price, with car specs read from the VIN.
+- 🔔 **Watch list:** save cars and get notified when the price drops.
+- 🤖 **Fast listing for dealers:** add a car in seconds with AI and VIN decoding, then track views, calls and WhatsApp taps.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=app.steren.app"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/steren-cars-%D8%B3%D8%AA%D9%8A%D8%B1%D9%86-%D9%83%D8%A7%D8%B1%D8%B2/id6773793131"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+</p>
+
+<p align="center">
+  <a href="https://steren.app/ar"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+<!-- ──────────────── Aqarwy ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/aqarwy/id6764077147"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/94/ca/a694caa8-9499-80d6-33bc-81e13cda10e2/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="96" height="96" alt="Aqarwy app icon" /></a>
+</p>
+
+<h3 align="center">Aqarwy</h3>
+
+<p align="center">
+  Real estate platform for buying and renting property across Egypt
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Real_estate-374151?style=flat-square" alt="Real estate" />
+  <img src="https://img.shields.io/badge/Egypt-374151?style=flat-square" alt="Egypt" />
+</p>
+
+- 🏠 **Listings:** apartments, villas, offices and land for sale or rent in every governorate.
+- ✅ **Verified ads:** listings from trusted owners and agents, with direct contact.
+- 📝 **Property requests:** post what you are looking for and let owners reach you.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.aqarwy.app"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/aqarwy/id6764077147"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+</p>
+
+<p align="center">
+  <a href="https://aqarwy.com/ar"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
 <!-- ──────────────── Savior ──────────────── -->
 
 <p align="center">
@@ -242,29 +432,6 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.art4muslim.savior"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
   <a href="https://apps.apple.com/us/app/%D8%A7%D9%84%D9%85%D9%86%D9%82%D8%B0-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84/id6749821522"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
-</p>
-
-<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
-
-<!-- ──────────────── VIT Club ──────────────── -->
-
-<p align="center">
-  <a href="https://apps.apple.com/sa/app/vit-fitness/id1645092433"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/9c/85/2d/9c852d3c-61cf-00bc-c0c9-7fddeb969ace/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/400x400ia-75.webp" width="96" height="96" alt="VIT Club app icon" /></a>
-</p>
-
-<h3 align="center">VIT Club</h3>
-
-<p align="center">
-  App for a women's sports club, with classes and an all-female team of trainers<br />
-  <sub>Gymmawy</sub>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Fitness-374151?style=flat-square" alt="Fitness" />
-</p>
-
-<p align="center">
-  <a href="https://apps.apple.com/sa/app/vit-fitness/id1645092433"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -298,25 +465,87 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
-<!-- ──────────────── Maqadhina ──────────────── -->
+<!-- ──────────────── Sheikh Ahmed ──────────────── -->
 
 <p align="center">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/21/09/6a210994-582f-0c34-0080-13d41a3b67a4/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/400x400ia-75.webp" width="96" height="96" alt="Maqadhina app icon" />
+  <a href="https://apps.apple.com/us/app/sheikh-ahmed/id6810906962"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ca/3f/2c/ca3f2c71-9fc1-1b1f-349e-7ef474116ea3/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="96" height="96" alt="Sheikh Ahmed app icon" /></a>
 </p>
 
-<h3 align="center">Maqadhina</h3>
+<h3 align="center">Sheikh Ahmed</h3>
 
 <p align="center">
-  Grocery shopping app for everyday needs
+  Daily worship companion with prayer times, the Quran and adhkar
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Grocery-374151?style=flat-square" alt="Grocery" />
+  <img src="https://img.shields.io/badge/Islamic-374151?style=flat-square" alt="Islamic" />
 </p>
 
-- 🌍 **Four languages:** Arabic, English, Urdu and Indonesian.
-- 🧺 **Saved baskets:** keep several baskets and come back to them anytime.
-- 📤 **Shared baskets:** send your shopping list to someone else.
+- 🕌 **Prayer times and adhan:** calculated from your location, with 13 calculation methods and a choice of adhan.
+- 📖 **Holy Quran:** in the traditional Mushaf script, plus Quran radio stations.
+- 📿 **Adhkar and tracking:** daily supplications and a tracker for your worship.
+- 🌐 **Two languages:** Arabic and English.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.manassa.sheikhahmed"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/sheikh-ahmed/id6810906962"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+<!-- ──────────────── Homie ──────────────── -->
+
+<p align="center">
+  <a href="https://homie-eg.com/"><img src="https://homie-eg.com/apple-icon.png" width="96" height="96" alt="Homie app icon" /></a>
+</p>
+
+<h3 align="center">Homie</h3>
+
+<p align="center">
+  Online store for home essentials, kitchenware and decor in Egypt
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Web-374151?style=flat-square" alt="Web" />
+  <img src="https://img.shields.io/badge/E--commerce-374151?style=flat-square" alt="E-commerce" />
+  <img src="https://img.shields.io/badge/Egypt-374151?style=flat-square" alt="Egypt" />
+</p>
+
+- 🛒 **Full store:** categories, search, bundles, best sellers and new arrivals.
+- 🏷️ **Offers:** discount codes and seasonal deals.
+- 📱 **Mobile first:** a responsive website that works well on phones.
+
+<p align="center">
+  <a href="https://homie-eg.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+<!-- ──────────────── Madrastna ──────────────── -->
+
+<p align="center">
+  <a href="https://madrastna.pages.dev/"><img src="https://madrastna.pages.dev/assets/icon/apple-touch-icon.png" width="96" height="96" alt="Madrastna app icon" /></a>
+</p>
+
+<h3 align="center">Madrastna</h3>
+
+<p align="center">
+  Free learning platform with video lessons that follow Egypt's school curriculum
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Web-374151?style=flat-square" alt="Web" />
+  <img src="https://img.shields.io/badge/Education-374151?style=flat-square" alt="Education" />
+  <img src="https://img.shields.io/badge/Egypt-374151?style=flat-square" alt="Egypt" />
+</p>
+
+- 🎓 **Free lessons:** video lectures for primary, preparatory and first-year secondary students.
+- 🧭 **Simple path:** choose your grade, then the subject, then the teacher you like.
+- 🗓️ **Class schedules:** a timetable for every grade.
+
+<p align="center">
+  <a href="https://madrastna.pages.dev/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+</p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
@@ -347,7 +576,7 @@
 <!-- ──────────────── Hasry ──────────────── -->
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.hasry.tkwin"><img src="https://play-lh.googleusercontent.com/Z1Lv2_v9lwFDMwePfT7nozq9V5cBNHgcAK16fzOj6jbAt5jmaQojfWkHHgqn-9nN6ttRKlLJx2o7qgqsq-yg=w480-h960-rw" width="96" height="96" alt="Hasry app icon" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.hasry.tkwin"><img src="https://play-lh.googleusercontent.com/Z1Lv2_v9lwFDMwePfT7nozq9V5cBNHgcAK16fzOj6jbAt5jmaQojfWkHHgqn-9nN6ttRKlLJx2o7qgqsq-yg=s192-br45" width="96" height="96" alt="Hasry app icon" /></a>
 </p>
 
 <h3 align="center">Hasry</h3>
@@ -364,6 +593,28 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.hasry.tkwin"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>
 </p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+<!-- ──────────────── Maqadhina ──────────────── -->
+
+<p align="center">
+  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/21/09/6a210994-582f-0c34-0080-13d41a3b67a4/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/400x400ia-75.webp" width="96" height="96" alt="Maqadhina app icon" />
+</p>
+
+<h3 align="center">Maqadhina</h3>
+
+<p align="center">
+  Grocery shopping app for everyday needs
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Grocery-374151?style=flat-square" alt="Grocery" />
+</p>
+
+- 🌍 **Four languages:** Arabic, English, Urdu and Indonesian.
+- 🧺 **Saved baskets:** keep several baskets and come back to them anytime.
+- 📤 **Shared baskets:** send your shopping list to someone else.
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
