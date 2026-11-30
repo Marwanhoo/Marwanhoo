@@ -55,8 +55,8 @@
 - 📦 **Order tracking:** live status from packing to delivery.
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.locallyeg"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
-  <a href="https://apps.apple.com/us/app/locallyeg/id6743131334"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.locallyeg"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/locallyeg/id6743131334"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
 </p>
 
 <p align="center">
@@ -96,8 +96,8 @@
 - 🌐 **Three languages:** Arabic, English and French, with dark mode.
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.teleoceans.mohameek"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
-  <a href="https://apps.apple.com/us/app/mohameek/id6757976609"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.teleoceans.mohameek"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/mohameek/id6757976609"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
 </p>
 
 <p align="center">
@@ -134,8 +134,8 @@
 - 📝 **Reports:** send agricultural and livestock reports from the app.
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.mewa.mowecitizens"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
-  <a href="https://apps.apple.com/sa/app/%D9%86%D9%85%D8%A7/id1403130251"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.mewa.mowecitizens"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/sa/app/%D9%86%D9%85%D8%A7/id1403130251"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
 </p>
 
 <p align="center">
@@ -172,8 +172,8 @@
 - 📱 **Three stores:** released on the App Store, Google Play and Huawei AppGallery.
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.q8aqar.com"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
-  <a href="https://apps.apple.com/us/app/%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA/id6450605820"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.q8aqar.com"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA/id6450605820"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
 </p>
 
 <p align="center">
@@ -206,8 +206,8 @@
 - 📦 **Order tracking:** follow the job, chat with the supplier and rate the work.
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.mhsneen.tasera"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
-  <a href="https://apps.apple.com/us/app/%D8%A7%D8%B3%D9%87%D9%84-%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9/id6748383709"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.mhsneen.tasera"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/%D8%A7%D8%B3%D9%87%D9%84-%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9/id6748383709"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
 </p>
 
 <p align="center">
@@ -240,8 +240,8 @@
 - 👨‍👩‍👧 **Family members:** add your family so they share the membership benefits.
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.teleoceans.saveplus"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
-  <a href="https://apps.apple.com/sa/app/save-plus-%D9%85%D8%B2%D8%A7%D9%8A%D8%A7-%D8%B3%D9%8A%D9%81-%D8%A8%D9%84%D8%B3/id1329933794"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.teleoceans.saveplus"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/sa/app/save-plus-%D9%85%D8%B2%D8%A7%D9%8A%D8%A7-%D8%B3%D9%8A%D9%81-%D8%A8%D9%84%D8%B3/id1329933794"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
 </p>
 
 <p align="center">
@@ -277,8 +277,8 @@
 - 🔎 **Gym guide:** the [Gymmawy guide app](https://play.google.com/store/apps/details?id=com.gymmawy) lists more than 747 gyms across Egypt.
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.gymmawy.app"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
-  <a href="https://apps.apple.com/us/app/gymmawy-gym-club-members/id6835888525"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.gymmawy.app"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/gymmawy-gym-club-members/id6835888525"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
 </p>
 
 <p align="center">
@@ -363,7 +363,7 @@
 - 👥 **Group challenges:** join friends and beat a boss with your steps.
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.gamdeen"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.gamdeen"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>
 </p>
 
 <p align="center">
@@ -395,8 +395,8 @@
 - 🤖 **Fast listing for dealers:** add a car in seconds with AI and VIN decoding, then track views, calls and WhatsApp taps.
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=app.steren.app"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
-  <a href="https://apps.apple.com/us/app/steren-cars-%D8%B3%D8%AA%D9%8A%D8%B1%D9%86-%D9%83%D8%A7%D8%B1%D8%B2/id6773793131"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=app.steren.app"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/steren-cars-%D8%B3%D8%AA%D9%8A%D8%B1%D9%86-%D9%83%D8%A7%D8%B1%D8%B2/id6773793131"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
 </p>
 
 <p align="center">
@@ -427,8 +427,8 @@
 - 📝 **Property requests:** post what you are looking for and let owners reach you.
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.aqarwy.app"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
-  <a href="https://apps.apple.com/us/app/aqarwy/id6764077147"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.aqarwy.app"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/aqarwy/id6764077147"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
 </p>
 
 <p align="center">
@@ -461,8 +461,8 @@
 - 🔧 **Many services:** plumbing, electricity, carpentry, air conditioning and more.
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.art4muslim.savior"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
-  <a href="https://apps.apple.com/us/app/%D8%A7%D9%84%D9%85%D9%86%D9%82%D8%B0-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84/id6749821522"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.art4muslim.savior"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/%D8%A7%D9%84%D9%85%D9%86%D9%82%D8%B0-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84/id6749821522"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -490,8 +490,8 @@
 - ⭐ **Trato Premium:** a paid plan with an upgraded experience.
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.fusion.codin.trato"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
-  <a href="https://apps.apple.com/eg/app/trato/id1457897864"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.fusion.codin.trato"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/eg/app/trato/id1457897864"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -518,8 +518,8 @@
 - 🌐 **Two languages:** Arabic and English.
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.manassa.sheikhahmed"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
-  <a href="https://apps.apple.com/us/app/sheikh-ahmed/id6810906962"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.manassa.sheikhahmed"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/sheikh-ahmed/id6810906962"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -598,8 +598,8 @@
 </p>
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.art4muslim.matlobk"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>&nbsp;
-  <a href="https://apps.apple.com/us/app/%D9%85%D8%B7%D9%84%D9%88%D8%A8%D9%83/id6608978782"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="132" alt="Download on the App Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.art4muslim.matlobk"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/%D9%85%D8%B7%D9%84%D9%88%D8%A8%D9%83/id6608978782"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -622,7 +622,7 @@
 </p>
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.hasry.tkwin"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="149" alt="Get it on Google Play" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.hasry.tkwin"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
