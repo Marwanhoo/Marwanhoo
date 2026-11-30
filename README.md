@@ -13,10 +13,16 @@
 🤖 **AI-native engineering.** I ship AI features to production, such as virtual try-on and smart matching.
 
 <p align="center">
-  <a href="https://linkedin.com/in/marwanhoo"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="40" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;
-  <a href="https://wa.me/+201090039341"><img src="https://img.icons8.com/fluency/96/whatsapp.png" width="40" height="40" alt="WhatsApp" /></a>&nbsp;&nbsp;
-  <a href="mailto:marwanhoo.swe@gmail.com"><img src="https://img.icons8.com/fluency/96/gmail-new.png" width="40" height="40" alt="Email" /></a>&nbsp;&nbsp;
-  <a href="https://marwanhoo.bio.link/"><img src="https://img.icons8.com/fluency/96/link.png" width="40" height="40" alt="All links" /></a>
+  <a href="https://linkedin.com/in/marwanhoo"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="40" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="https://wa.me/+201090039341"><img src="https://img.icons8.com/fluency/96/whatsapp.png" width="40" alt="WhatsApp" /></a>&nbsp;&nbsp;
+  <a href="mailto:marwanhoo.swe@gmail.com"><img src="https://img.icons8.com/fluency/96/gmail-new.png" width="40" alt="Email" /></a>&nbsp;&nbsp;
+  <a href="https://marwanhoo.bio.link/"><img src="https://img.icons8.com/fluency/96/link.png" width="40" alt="All links" /></a>
+</p>
+
+<p align="center">
+  <a href="#user-content-projects"><kbd>Projects</kbd></a>&nbsp;&nbsp;
+  <a href="#user-content-tech-stack"><kbd>Tech stack</kbd></a>&nbsp;&nbsp;
+  <a href="#user-content-contact"><kbd>Contact</kbd></a>
 </p>
 
 <!-- The CV link returns here once the new ATS-friendly CV is ready. -->
@@ -60,10 +66,10 @@
 </p>
 
 <p align="center">
-  <a href="https://locallyeg.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>&nbsp;&nbsp;
-  <a href="https://www.instagram.com/locally__eg"><img src="https://img.icons8.com/fluency/96/instagram-new.png" width="30" height="30" alt="Instagram" /></a>&nbsp;&nbsp;
-  <a href="https://www.facebook.com/locallyeg"><img src="https://img.icons8.com/fluency/96/facebook-new.png" width="30" height="30" alt="Facebook" /></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/company/the-locally-experience/"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="30" height="30" alt="LinkedIn" /></a>
+  <a href="https://locallyeg.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>&nbsp;&nbsp;
+  <a href="https://www.instagram.com/locally__eg"><img src="https://img.icons8.com/fluency/96/instagram-new.png" width="30" alt="Instagram" /></a>&nbsp;&nbsp;
+  <a href="https://www.facebook.com/locallyeg"><img src="https://img.icons8.com/fluency/96/facebook-new.png" width="30" alt="Facebook" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/company/the-locally-experience/"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="30" alt="LinkedIn" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -101,7 +107,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mohameek-eg.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+  <a href="https://mohameek-eg.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -139,7 +145,7 @@
 </p>
 
 <p align="center">
-  <a href="https://naama.sa/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+  <a href="https://naama.sa/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -177,7 +183,7 @@
 </p>
 
 <p align="center">
-  <a href="https://q8aqar.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+  <a href="https://q8aqar.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -211,7 +217,7 @@
 </p>
 
 <p align="center">
-  <a href="https://site.asahltasira.sa/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+  <a href="https://site.asahltasira.sa/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -249,7 +255,7 @@
 </p>
 
 <p align="center">
-  <a href="https://exclusaveapp.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+  <a href="https://exclusaveapp.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -282,7 +288,7 @@
 </p>
 
 <p align="center">
-  <a href="https://gymmawy.com/ar"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+  <a href="https://gymmawy.com/ar"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
 </p>
 
 <p align="center">
@@ -381,7 +387,7 @@
 </p>
 
 <p align="center">
-  <a href="https://gamdeen.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+  <a href="https://gamdeen.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -414,7 +420,7 @@
 </p>
 
 <p align="center">
-  <a href="https://steren.app/ar"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+  <a href="https://steren.app/ar"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -446,7 +452,7 @@
 </p>
 
 <p align="center">
-  <a href="https://aqarwy.com/ar"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+  <a href="https://aqarwy.com/ar"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -561,7 +567,7 @@
 - 📱 **Mobile first:** a responsive website that works well on phones.
 
 <p align="center">
-  <a href="https://homie-eg.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+  <a href="https://homie-eg.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -589,7 +595,7 @@
 - 🗓️ **Class schedules:** a timetable for every grade.
 
 <p align="center">
-  <a href="https://madrastna.pages.dev/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" height="30" alt="Website" /></a>
+  <a href="https://madrastna.pages.dev/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -692,10 +698,10 @@
 **Need an app built, or a technical partner for your product?** My team and I take mobile projects from idea to store release.
 
 <p align="center">
-  <a href="https://linkedin.com/in/marwanhoo"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="40" height="40" alt="LinkedIn" /></a>&nbsp;&nbsp;
-  <a href="https://wa.me/+201090039341"><img src="https://img.icons8.com/fluency/96/whatsapp.png" width="40" height="40" alt="WhatsApp" /></a>&nbsp;&nbsp;
-  <a href="mailto:marwanhoo.swe@gmail.com"><img src="https://img.icons8.com/fluency/96/gmail-new.png" width="40" height="40" alt="Email" /></a>&nbsp;&nbsp;
-  <a href="https://marwanhoo.bio.link/"><img src="https://img.icons8.com/fluency/96/link.png" width="40" height="40" alt="All links" /></a>
+  <a href="https://linkedin.com/in/marwanhoo"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="40" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="https://wa.me/+201090039341"><img src="https://img.icons8.com/fluency/96/whatsapp.png" width="40" alt="WhatsApp" /></a>&nbsp;&nbsp;
+  <a href="mailto:marwanhoo.swe@gmail.com"><img src="https://img.icons8.com/fluency/96/gmail-new.png" width="40" alt="Email" /></a>&nbsp;&nbsp;
+  <a href="https://marwanhoo.bio.link/"><img src="https://img.icons8.com/fluency/96/link.png" width="40" alt="All links" /></a>
 </p>
 
 <p align="center">
