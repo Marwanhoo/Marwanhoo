@@ -1,3 +1,5 @@
+<img width="492" height="160" alt="website-badge" src="https://github.com/user-attachments/assets/5efb1f5d-0cef-4f3b-bdf6-6fff634ff6f5" />
+
 <h1 align="center">Muhammad Anwar Marwan</h1>
 
 <p align="center">
