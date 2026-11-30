@@ -19,12 +19,6 @@
   <a href="https://marwanhoo.bio.link/"><img src="https://img.icons8.com/fluency/96/link.png" width="40" alt="All links" /></a>
 </p>
 
-<p align="center">
-  <a href="#user-content-projects"><kbd>Projects</kbd></a>&nbsp;&nbsp;
-  <a href="#user-content-tech-stack"><kbd>Tech stack</kbd></a>&nbsp;&nbsp;
-  <a href="#user-content-contact"><kbd>Contact</kbd></a>
-</p>
-
 <!-- The CV link returns here once the new ATS-friendly CV is ready. -->
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
