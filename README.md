@@ -1,5 +1,3 @@
-<img width="492" height="160" alt="website-badge" src="https://github.com/user-attachments/assets/5efb1f5d-0cef-4f3b-bdf6-6fff634ff6f5" />
-
 <h1 align="center">Muhammad Anwar Marwan</h1>
 
 <p align="center">
@@ -59,10 +57,10 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.locallyeg"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
   <a href="https://apps.apple.com/us/app/locallyeg/id6743131334"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
+  <a href="https://locallyeg.com/"><img src="https://github.com/user-attachments/assets/5efb1f5d-0cef-4f3b-bdf6-6fff634ff6f5" width="123" hspace="4" alt="Website" /></a>
 </p>
 
 <p align="center">
-  <a href="https://locallyeg.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>&nbsp;&nbsp;
   <a href="https://www.instagram.com/locally__eg"><img src="https://img.icons8.com/fluency/96/instagram-new.png" width="30" alt="Instagram" /></a>&nbsp;&nbsp;
   <a href="https://www.facebook.com/locallyeg"><img src="https://img.icons8.com/fluency/96/facebook-new.png" width="30" alt="Facebook" /></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/company/the-locally-experience/"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="30" alt="LinkedIn" /></a>
@@ -80,7 +78,8 @@
 
 <p align="center">
   Legal consultations with verified Egyptian lawyers<br />
-  <sub><b>Technical Lead</b> &nbsp;·&nbsp; Teleoceans</sub>
+  <sub><b>Technical Lead</b> &nbsp;·&nbsp; Teleoceans</sub><br />
+  <sub>Client: <a href="https://www.seadakomsan.com/">Seada &amp; Abo Al-Komsan</a> law firm</sub>
 </p>
 
 <p align="center">
@@ -100,10 +99,7 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.teleoceans.mohameek"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
   <a href="https://apps.apple.com/us/app/mohameek/id6757976609"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
-</p>
-
-<p align="center">
-  <a href="https://mohameek-eg.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
+  <a href="https://mohameek-eg.com/"><img src="https://github.com/user-attachments/assets/5efb1f5d-0cef-4f3b-bdf6-6fff634ff6f5" width="123" hspace="4" alt="Website" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -138,10 +134,7 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.mewa.mowecitizens"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
   <a href="https://apps.apple.com/sa/app/%D9%86%D9%85%D8%A7/id1403130251"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
-</p>
-
-<p align="center">
-  <a href="https://naama.sa/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
+  <a href="https://naama.sa/"><img src="https://github.com/user-attachments/assets/5efb1f5d-0cef-4f3b-bdf6-6fff634ff6f5" width="123" hspace="4" alt="Website" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -176,82 +169,35 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.q8aqar.com"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
   <a href="https://apps.apple.com/us/app/%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA/id6450605820"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
-</p>
-
-<p align="center">
-  <a href="https://q8aqar.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
+  <a href="https://q8aqar.com/"><img src="https://github.com/user-attachments/assets/5efb1f5d-0cef-4f3b-bdf6-6fff634ff6f5" width="123" hspace="4" alt="Website" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
-<!-- ──────────────── Asahl Tasira ──────────────── -->
+<!-- ──────────────── Homie ──────────────── -->
 
 <p align="center">
-  <a href="https://apps.apple.com/us/app/%D8%A7%D8%B3%D9%87%D9%84-%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9/id6748383709"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/3f/86/4d3f866f-a343-d14e-5ec8-d5be6a964bd8/Placeholder.mill/400x400bb-75.webp" width="96" height="96" alt="Asahl Tasira app icon" /></a>
+  <a href="https://homie-eg.com/"><img src="https://homie-eg.com/apple-icon.png" width="96" height="96" alt="Homie app icon" /></a>
 </p>
 
-<h3 align="center">Asahl Tasira</h3>
+<h3 align="center">Homie</h3>
 
 <p align="center">
-  Saudi marketplace for construction and home service quotes
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Marketplace-374151?style=flat-square" alt="Marketplace" />
-  <img src="https://img.shields.io/badge/Saudi_Arabia-374151?style=flat-square" alt="Saudi Arabia" />
-  <img src="https://img.shields.io/badge/50K%2B_downloads-1F883D?style=flat-square" alt="50K+ downloads" />
-</p>
-
-- 🧾 **Request a quote:** describe the job and receive offers from certified suppliers, often within minutes.
-- ✅ **Checked suppliers:** every supplier is reviewed before joining.
-- 💳 **Flexible payments:** card, cash, wallet or installments.
-- 📦 **Order tracking:** follow the job, chat with the supplier and rate the work.
-
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.mhsneen.tasera"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
-  <a href="https://apps.apple.com/us/app/%D8%A7%D8%B3%D9%87%D9%84-%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9/id6748383709"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
+  Online store for home essentials, kitchenware and decor in Egypt
 </p>
 
 <p align="center">
-  <a href="https://site.asahltasira.sa/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
+  <img src="https://img.shields.io/badge/Web-374151?style=flat-square" alt="Web" />
+  <img src="https://img.shields.io/badge/E--commerce-374151?style=flat-square" alt="E-commerce" />
+  <img src="https://img.shields.io/badge/Egypt-374151?style=flat-square" alt="Egypt" />
 </p>
 
-<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
-
-<!-- ──────────────── Save Plus ──────────────── -->
-
-<p align="center">
-  <a href="https://apps.apple.com/sa/app/save-plus-%D9%85%D8%B2%D8%A7%D9%8A%D8%A7-%D8%B3%D9%8A%D9%81-%D8%A8%D9%84%D8%B3/id1329933794"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/d1/fc/5cd1fc03-5dfc-bcdd-3267-eaf88f3f8330/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="96" height="96" alt="Save Plus app icon" /></a>
-</p>
-
-<h3 align="center">Save Plus</h3>
+- 🛒 **Full store:** categories, search, bundles, best sellers and new arrivals.
+- 🏷️ **Offers:** discount codes and seasonal deals.
+- 📱 **Mobile first:** a responsive website that works well on phones.
 
 <p align="center">
-  Benefits and discounts app for students, employees and families in Saudi Arabia<br />
-  <sub>Teleoceans</sub>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Benefits-374151?style=flat-square" alt="Benefits" />
-  <img src="https://img.shields.io/badge/Saudi_Arabia-374151?style=flat-square" alt="Saudi Arabia" />
-</p>
-
-- 🗺️ **Nearby offers:** find discounts around you on the map.
-- 📷 **Scan to save:** scan the merchant's QR code and get the discount on the spot.
-- 🎁 **Points and rewards:** collect points and exchange them for rewards and vouchers.
-- 👨‍👩‍👧 **Family members:** add your family so they share the membership benefits.
-
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.teleoceans.saveplus"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
-  <a href="https://apps.apple.com/sa/app/save-plus-%D9%85%D8%B2%D8%A7%D9%8A%D8%A7-%D8%B3%D9%8A%D9%81-%D8%A8%D9%84%D8%B3/id1329933794"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
-</p>
-
-<p align="center">
-  <sub>Also on Google Play as <a href="https://play.google.com/store/apps/details?id=com.exclusave">ExcluSave</a>, the earlier Android app.</sub>
-</p>
-
-<p align="center">
-  <a href="https://exclusaveapp.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
+  <a href="https://homie-eg.com/"><img src="https://github.com/user-attachments/assets/5efb1f5d-0cef-4f3b-bdf6-6fff634ff6f5" width="123" alt="Website" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -281,10 +227,7 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.gymmawy.app"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
   <a href="https://apps.apple.com/us/app/gymmawy-gym-club-members/id6835888525"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
-</p>
-
-<p align="center">
-  <a href="https://gymmawy.com/ar"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
+  <a href="https://gymmawy.com/ar"><img src="https://github.com/user-attachments/assets/5efb1f5d-0cef-4f3b-bdf6-6fff634ff6f5" width="123" hspace="4" alt="Website" /></a>
 </p>
 
 <p align="center">
@@ -380,105 +323,42 @@
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.gamdeen"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>
-</p>
-
-<p align="center">
-  <a href="https://gamdeen.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
+  <a href="https://gamdeen.com/"><img src="https://github.com/user-attachments/assets/5efb1f5d-0cef-4f3b-bdf6-6fff634ff6f5" width="123" hspace="4" alt="Website" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
-<!-- ──────────────── Steren Cars ──────────────── -->
+<!-- ──────────────── Save Plus ──────────────── -->
 
 <p align="center">
-  <a href="https://apps.apple.com/us/app/steren-cars-%D8%B3%D8%AA%D9%8A%D8%B1%D9%86-%D9%83%D8%A7%D8%B1%D8%B2/id6773793131"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/bd/a4/7dbda4cf-5537-50d1-f1fb-874ca8d5fdd6/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="96" height="96" alt="Steren Cars app icon" /></a>
+  <a href="https://apps.apple.com/sa/app/save-plus-%D9%85%D8%B2%D8%A7%D9%8A%D8%A7-%D8%B3%D9%8A%D9%81-%D8%A8%D9%84%D8%B3/id1329933794"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/d1/fc/5cd1fc03-5dfc-bcdd-3267-eaf88f3f8330/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="96" height="96" alt="Save Plus app icon" /></a>
 </p>
 
-<h3 align="center">Steren Cars</h3>
+<h3 align="center">Save Plus</h3>
 
 <p align="center">
-  Iraq's car marketplace for new and used cars from verified dealers
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Marketplace-374151?style=flat-square" alt="Marketplace" />
-  <img src="https://img.shields.io/badge/Iraq-374151?style=flat-square" alt="Iraq" />
-</p>
-
-- 🔎 **Smart search:** filter by brand, price, year, mileage and body type.
-- 💵 **Real prices:** every listing shows its price, with car specs read from the VIN.
-- 🔔 **Watch list:** save cars and get notified when the price drops.
-- 🤖 **Fast listing for dealers:** add a car in seconds with AI and VIN decoding, then track views, calls and WhatsApp taps.
-
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=app.steren.app"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
-  <a href="https://apps.apple.com/us/app/steren-cars-%D8%B3%D8%AA%D9%8A%D8%B1%D9%86-%D9%83%D8%A7%D8%B1%D8%B2/id6773793131"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
+  Benefits and discounts app for students, employees and families in Saudi Arabia<br />
+  <sub>Teleoceans</sub>
 </p>
 
 <p align="center">
-  <a href="https://steren.app/ar"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
-</p>
-
-<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
-
-<!-- ──────────────── Aqarwy ──────────────── -->
-
-<p align="center">
-  <a href="https://apps.apple.com/us/app/aqarwy/id6764077147"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/94/ca/a694caa8-9499-80d6-33bc-81e13cda10e2/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="96" height="96" alt="Aqarwy app icon" /></a>
-</p>
-
-<h3 align="center">Aqarwy</h3>
-
-<p align="center">
-  Real estate platform for buying and renting property across Egypt
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Real_estate-374151?style=flat-square" alt="Real estate" />
-  <img src="https://img.shields.io/badge/Egypt-374151?style=flat-square" alt="Egypt" />
-</p>
-
-- 🏠 **Listings:** apartments, villas, offices and land for sale or rent in every governorate.
-- ✅ **Verified ads:** listings from trusted owners and agents, with direct contact.
-- 📝 **Property requests:** post what you are looking for and let owners reach you.
-
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.aqarwy.app"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
-  <a href="https://apps.apple.com/us/app/aqarwy/id6764077147"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
-</p>
-
-<p align="center">
-  <a href="https://aqarwy.com/ar"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
-</p>
-
-<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
-
-<!-- ──────────────── Savior ──────────────── -->
-
-<p align="center">
-  <a href="https://apps.apple.com/us/app/%D8%A7%D9%84%D9%85%D9%86%D9%82%D8%B0-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84/id6749821522"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/75/89/4375895e-2dc4-70ce-3640-fc7d5ca1d139/Placeholder.mill/400x400bb-75.webp" width="96" height="96" alt="Savior app icon" /></a>
-</p>
-
-<h3 align="center">Savior</h3>
-
-<p align="center">
-  Home maintenance app that connects customers with technicians
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Home_services-374151?style=flat-square" alt="Home services" />
+  <img src="https://img.shields.io/badge/Benefits-374151?style=flat-square" alt="Benefits" />
   <img src="https://img.shields.io/badge/Saudi_Arabia-374151?style=flat-square" alt="Saudi Arabia" />
 </p>
 
-**What we did:** A freelance project in Riyadh. Our team took it from an idea to a finished product, end to end.
-
-- 👤 **Customer side:** send a request and choose the service details.
-- 🛠️ **Technician side:** receive requests and send price offers.
-- 🔧 **Many services:** plumbing, electricity, carpentry, air conditioning and more.
+- 🗺️ **Nearby offers:** find discounts around you on the map.
+- 📷 **Scan to save:** scan the merchant's QR code and get the discount on the spot.
+- 🎁 **Points and rewards:** collect points and exchange them for rewards and vouchers.
+- 👨‍👩‍👧 **Family members:** add your family so they share the membership benefits.
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.art4muslim.savior"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
-  <a href="https://apps.apple.com/us/app/%D8%A7%D9%84%D9%85%D9%86%D9%82%D8%B0-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84/id6749821522"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.teleoceans.saveplus"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/sa/app/save-plus-%D9%85%D8%B2%D8%A7%D9%8A%D8%A7-%D8%B3%D9%8A%D9%81-%D8%A8%D9%84%D8%B3/id1329933794"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
+  <a href="https://exclusaveapp.com/"><img src="https://github.com/user-attachments/assets/5efb1f5d-0cef-4f3b-bdf6-6fff634ff6f5" width="123" hspace="4" alt="Website" /></a>
+</p>
+
+<p align="center">
+  <sub>Also on Google Play as <a href="https://play.google.com/store/apps/details?id=com.exclusave">ExcluSave</a>, the earlier Android app.</sub>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -512,6 +392,97 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
+<!-- ──────────────── Steren Cars ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/steren-cars-%D8%B3%D8%AA%D9%8A%D8%B1%D9%86-%D9%83%D8%A7%D8%B1%D8%B2/id6773793131"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/bd/a4/7dbda4cf-5537-50d1-f1fb-874ca8d5fdd6/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="96" height="96" alt="Steren Cars app icon" /></a>
+</p>
+
+<h3 align="center">Steren Cars</h3>
+
+<p align="center">
+  Iraq's car marketplace for new and used cars from verified dealers
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Marketplace-374151?style=flat-square" alt="Marketplace" />
+  <img src="https://img.shields.io/badge/Iraq-374151?style=flat-square" alt="Iraq" />
+</p>
+
+- 🔎 **Smart search:** filter by brand, price, year, mileage and body type.
+- 💵 **Real prices:** every listing shows its price, with car specs read from the VIN.
+- 🔔 **Watch list:** save cars and get notified when the price drops.
+- 🤖 **Fast listing for dealers:** add a car in seconds with AI and VIN decoding, then track views, calls and WhatsApp taps.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=app.steren.app"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/steren-cars-%D8%B3%D8%AA%D9%8A%D8%B1%D9%86-%D9%83%D8%A7%D8%B1%D8%B2/id6773793131"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
+  <a href="https://steren.app/ar"><img src="https://github.com/user-attachments/assets/5efb1f5d-0cef-4f3b-bdf6-6fff634ff6f5" width="123" hspace="4" alt="Website" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+<!-- ──────────────── Savior ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/%D8%A7%D9%84%D9%85%D9%86%D9%82%D8%B0-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84/id6749821522"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/75/89/4375895e-2dc4-70ce-3640-fc7d5ca1d139/Placeholder.mill/400x400bb-75.webp" width="96" height="96" alt="Savior app icon" /></a>
+</p>
+
+<h3 align="center">Savior</h3>
+
+<p align="center">
+  Home maintenance app that connects customers with technicians<br />
+  <sub><a href="https://www.art4muslim.com/">Art4Muslim</a></sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Home_services-374151?style=flat-square" alt="Home services" />
+  <img src="https://img.shields.io/badge/Saudi_Arabia-374151?style=flat-square" alt="Saudi Arabia" />
+</p>
+
+**What we did:** A freelance project in Riyadh. Our team took it from an idea to a finished product, end to end.
+
+- 👤 **Customer side:** send a request and choose the service details.
+- 🛠️ **Technician side:** receive requests and send price offers.
+- 🔧 **Many services:** plumbing, electricity, carpentry, air conditioning and more.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.art4muslim.savior"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/%D8%A7%D9%84%D9%85%D9%86%D9%82%D8%B0-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84/id6749821522"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
+  <a href="https://almonqez-alshamel.com/"><img src="https://github.com/user-attachments/assets/5efb1f5d-0cef-4f3b-bdf6-6fff634ff6f5" width="123" hspace="4" alt="Website" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+<!-- ──────────────── Aqarwy ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/aqarwy/id6764077147"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/94/ca/a694caa8-9499-80d6-33bc-81e13cda10e2/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="96" height="96" alt="Aqarwy app icon" /></a>
+</p>
+
+<h3 align="center">Aqarwy</h3>
+
+<p align="center">
+  Real estate platform for buying and renting property across Egypt
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Real_estate-374151?style=flat-square" alt="Real estate" />
+  <img src="https://img.shields.io/badge/Egypt-374151?style=flat-square" alt="Egypt" />
+</p>
+
+- 🏠 **Listings:** apartments, villas, offices and land for sale or rent in every governorate.
+- ✅ **Verified ads:** listings from trusted owners and agents, with direct contact.
+- 📝 **Property requests:** post what you are looking for and let owners reach you.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.aqarwy.app"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/aqarwy/id6764077147"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
+  <a href="https://aqarwy.com/ar"><img src="https://github.com/user-attachments/assets/5efb1f5d-0cef-4f3b-bdf6-6fff634ff6f5" width="123" hspace="4" alt="Website" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
 <!-- ──────────────── Sheikh Ahmed ──────────────── -->
 
 <p align="center">
@@ -540,34 +511,6 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
-<!-- ──────────────── Homie ──────────────── -->
-
-<p align="center">
-  <a href="https://homie-eg.com/"><img src="https://homie-eg.com/apple-icon.png" width="96" height="96" alt="Homie app icon" /></a>
-</p>
-
-<h3 align="center">Homie</h3>
-
-<p align="center">
-  Online store for home essentials, kitchenware and decor in Egypt
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Web-374151?style=flat-square" alt="Web" />
-  <img src="https://img.shields.io/badge/E--commerce-374151?style=flat-square" alt="E-commerce" />
-  <img src="https://img.shields.io/badge/Egypt-374151?style=flat-square" alt="Egypt" />
-</p>
-
-- 🛒 **Full store:** categories, search, bundles, best sellers and new arrivals.
-- 🏷️ **Offers:** discount codes and seasonal deals.
-- 📱 **Mobile first:** a responsive website that works well on phones.
-
-<p align="center">
-  <a href="https://homie-eg.com/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
-</p>
-
-<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
-
 <!-- ──────────────── Madrastna ──────────────── -->
 
 <p align="center">
@@ -591,7 +534,43 @@
 - 🗓️ **Class schedules:** a timetable for every grade.
 
 <p align="center">
-  <a href="https://madrastna.pages.dev/"><img src="https://img.icons8.com/fluency/96/domain.png" width="30" alt="Website" /></a>
+  <a href="https://madrastna.pages.dev/"><img src="https://github.com/user-attachments/assets/5efb1f5d-0cef-4f3b-bdf6-6fff634ff6f5" width="123" alt="Website" /></a>
+</p>
+
+<p align="center">
+  <a href="https://madrastna.pages.dev/admin/"><img src="https://img.icons8.com/fluency/96/control-panel.png" width="30" alt="Admin panel" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
+<!-- ──────────────── Asahl Tasira ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/%D8%A7%D8%B3%D9%87%D9%84-%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9/id6748383709"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/3f/86/4d3f866f-a343-d14e-5ec8-d5be6a964bd8/Placeholder.mill/400x400bb-75.webp" width="96" height="96" alt="Asahl Tasira app icon" /></a>
+</p>
+
+<h3 align="center">Asahl Tasira</h3>
+
+<p align="center">
+  Saudi marketplace for construction and home service quotes<br />
+  <sub><a href="https://www.art4muslim.com/">Art4Muslim</a></sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Marketplace-374151?style=flat-square" alt="Marketplace" />
+  <img src="https://img.shields.io/badge/Saudi_Arabia-374151?style=flat-square" alt="Saudi Arabia" />
+  <img src="https://img.shields.io/badge/50K%2B_downloads-1F883D?style=flat-square" alt="50K+ downloads" />
+</p>
+
+- 🧾 **Request a quote:** describe the job and receive offers from certified suppliers, often within minutes.
+- ✅ **Checked suppliers:** every supplier is reviewed before joining.
+- 💳 **Flexible payments:** card, cash, wallet or installments.
+- 📦 **Order tracking:** follow the job, chat with the supplier and rate the work.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.mhsneen.tasera"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/%D8%A7%D8%B3%D9%87%D9%84-%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9/id6748383709"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
+  <a href="https://site.asahltasira.sa/"><img src="https://github.com/user-attachments/assets/5efb1f5d-0cef-4f3b-bdf6-6fff634ff6f5" width="123" hspace="4" alt="Website" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
@@ -605,7 +584,8 @@
 <h3 align="center">Matlobak</h3>
 
 <p align="center">
-  Marketplace for buying and selling new and used goods in Riyadh
+  Marketplace for buying and selling new and used goods in Riyadh<br />
+  <sub><a href="https://www.art4muslim.com/">Art4Muslim</a></sub>
 </p>
 
 <p align="center">
@@ -640,28 +620,6 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.hasry.tkwin"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>
 </p>
-
-<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
-
-<!-- ──────────────── Maqadhina ──────────────── -->
-
-<p align="center">
-  <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/21/09/6a210994-582f-0c34-0080-13d41a3b67a4/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/400x400ia-75.webp" width="96" height="96" alt="Maqadhina app icon" />
-</p>
-
-<h3 align="center">Maqadhina</h3>
-
-<p align="center">
-  Grocery shopping app for everyday needs
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Grocery-374151?style=flat-square" alt="Grocery" />
-</p>
-
-- 🌍 **Four languages:** Arabic, English, Urdu and Indonesian.
-- 🧺 **Saved baskets:** keep several baskets and come back to them anytime.
-- 📤 **Shared baskets:** send your shopping list to someone else.
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
