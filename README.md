@@ -561,7 +561,11 @@
   <img src="https://img.shields.io/badge/Egypt-374151?style=flat-square" alt="Egypt" />
 </p>
 
-**What I did:** I built the website with WordPress, and recently added a new Events section. See the [Networking Evening](https://ceoclubegypt.com/etn/networking-evening/) event page.
+**What I did:** I built the website with WordPress, and recently added a new Events section.
+
+- 🎟️ **Events:** every event has its own page with the agenda, the venue and ticket booking, like the [Networking Evening](https://ceoclubegypt.com/etn/networking-evening/).
+- 📝 **Membership:** business leaders apply online, and the club reviews every application.
+- 🤝 **Partners:** partnership options for companies, from one event to a full year.
 
 <p align="center">
   <a href="https://ceoclubegypt.com/"><img src="https://github.com/user-attachments/assets/5efb1f5d-0cef-4f3b-bdf6-6fff634ff6f5" width="123" alt="Website" /></a>
