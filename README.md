@@ -202,6 +202,41 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
+<!-- ──────────────── Korasty ──────────────── -->
+
+<p align="center">
+  <a href="https://apps.apple.com/us/app/korasty/id6825383164"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/aa/88/1eaa88d9-a367-ef92-e0f0-e90afc4d278b/Placeholder.mill/400x400Icon.ApSiOS01-75.webp" width="96" height="96" alt="Korasty app icon" /></a>
+</p>
+
+<h3 align="center">Korasty</h3>
+
+<p align="center">
+  Notebook app for private tutors: attendance, homework, grades and fees<br />
+  <sub><b>My own product</b></sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Education-374151?style=flat-square" alt="Education" />
+  <img src="https://img.shields.io/badge/Works_offline-374151?style=flat-square" alt="Works offline" />
+</p>
+
+**The challenge:** Replace a tutor's paper notebook with an app that is simple enough to use in the middle of a lesson.
+
+**What I did:** I designed and built the app end to end, from the requirements to the release on both stores, and I keep improving it with feedback from tutors.
+
+- ⏱️ **A session in a minute:** attendance, homework and grades for every student in a few taps.
+- 📇 **Student card:** each student's record and rank on one card, sent to the parent as an image on WhatsApp.
+- 🔔 **Automatic alerts:** repeated absences, missed homework and overdue fees.
+- 📴 **Works offline:** all data stays on the device, with backup and restore in one file.
+- 🌐 **Arabic and English:** on phones and tablets, with voice search and dark mode.
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.marwanhoo.omnia"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
+  <a href="https://apps.apple.com/us/app/korasty/id6825383164"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
 <!-- ──────────────── Gymmawy ──────────────── -->
 
 <p align="center">
