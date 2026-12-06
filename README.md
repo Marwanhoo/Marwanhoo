@@ -233,6 +233,7 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.marwanhoo.omnia"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/330px-Google_Play_Store_badge_EN.svg.png" width="135" alt="Get it on Google Play" /></a>&nbsp;
   <a href="https://apps.apple.com/us/app/korasty/id6825383164"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" width="120" alt="Download on the App Store" /></a>
+  <a href="https://korasty.app/"><img src="https://github.com/user-attachments/assets/5efb1f5d-0cef-4f3b-bdf6-6fff634ff6f5" width="123" hspace="4" alt="Website" /></a>
 </p>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
