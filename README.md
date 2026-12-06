@@ -609,6 +609,32 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
+<!-- ──────────────── Al-Barq Insecticides ──────────────── -->
+
+<h3 align="center">Al-Barq Insecticides</h3>
+
+<p align="center">
+  Online store for pest control products in Saudi Arabia
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Web-374151?style=flat-square" alt="Web" />
+  <img src="https://img.shields.io/badge/E--commerce-374151?style=flat-square" alt="E-commerce" />
+  <img src="https://img.shields.io/badge/Saudi_Arabia-374151?style=flat-square" alt="Saudi Arabia" />
+</p>
+
+**What I did:** I designed and built the store.
+
+- 🛒 **Order on WhatsApp:** customers fill a cart, add their name and city, and the site writes the order as a WhatsApp message, ready to send.
+- 📋 **Product details:** every product shows its specs, the pests it targets, how to use it and safety instructions.
+- 🌐 **Three languages:** Arabic, English and Hindi.
+
+<p align="center">
+  <a href="https://sites.google.com/view/elshimy-ksa/"><img src="https://github.com/user-attachments/assets/5efb1f5d-0cef-4f3b-bdf6-6fff634ff6f5" width="123" alt="Website" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
 <!-- ──────────────── Asahl Tasira ──────────────── -->
 
 <p align="center">
