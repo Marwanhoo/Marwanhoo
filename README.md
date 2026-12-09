@@ -238,6 +238,43 @@
 
 <p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
 
+<!-- ──────────────── Manassa ──────────────── -->
+
+<p align="center">
+  <a href="https://manassa.cloud/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://manassa.cloud/resources/assets/new_front/media/logos/manassa-logo.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://manassa.cloud/resources/assets/new_front/media/logos/manassa-logo-dark.svg" />
+      <img src="https://manassa.cloud/resources/assets/new_front/media/logos/manassa-logo-dark.svg" width="200" alt="Manassa logo" />
+    </picture>
+  </a>
+</p>
+
+<h3 align="center">Manassa</h3>
+
+<p align="center">
+  Software house platform with ready-made cloud systems for businesses
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Web-374151?style=flat-square" alt="Web" />
+  <img src="https://img.shields.io/badge/SaaS-374151?style=flat-square" alt="SaaS" />
+  <img src="https://img.shields.io/badge/Saudi_Arabia-374151?style=flat-square" alt="Saudi Arabia" />
+</p>
+
+**What I did:** I built the whole platform myself, end to end.
+
+- ☁️ **Ready-made systems:** point of sale, memberships, bookings, training and store reports, all in the cloud.
+- 🚀 **Start the same day:** subscribe to one system, add more as the business grows, with a 14-day free trial.
+- 📝 **Custom projects:** a short form to pick the project type, describe the idea and request a quote.
+- 🌐 **Two languages:** Arabic and English.
+
+<p align="center">
+  <a href="https://manassa.cloud/"><img src="https://github.com/user-attachments/assets/5efb1f5d-0cef-4f3b-bdf6-6fff634ff6f5" width="123" alt="Website" /></a>
+</p>
+
+<p align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" /></p>
+
 <!-- ──────────────── Gymmawy ──────────────── -->
 
 <p align="center">
